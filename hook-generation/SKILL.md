@@ -27,6 +27,8 @@ This skill reads real video data (view counts, captions, transcripts) through a 
 - If one is connected, use it for every step below.
 - If none is connected, say so once in one or two lines: the skill works best with a social-data connection, it takes about two minutes, there is a free tier, and the steps are in this skill's README. Then carry on with web search and any links the person gave, and label the result a lighter run.
 - Spend the person's credits carefully. A full run should stay around 30 to 40 requests: list videos first, then fetch transcripts only for the outliers you keep.
+- Search results can be very large. When a result is saved to a file or is too big to read, pull out only the fields you need with code (account, follower count, views, likes, caption, link, duration). Never read a whole result into the conversation.
+- From a transcript you only need the first one or two lines. Do not paste full transcripts into your answer.
 
 ## Step 1: Research the niche
 
@@ -42,10 +44,13 @@ Find out who is winning and what the audience cares about.
 
 Gather 10 to 20 videos that clearly outperformed.
 
-- Prefer outliers: a video with far more views than that account usually gets says more than a big account's average video.
+- Prefer outliers: a video with far more views than that account usually gets says more than a big account's average video. Views divided by the account's follower count is a quick test: a small account with a huge video is the strongest evidence.
+- Sort search results by likes or views, remove duplicates, and drop videos that matched the keyword but are not about the niche.
 - Get them from the data tool: a profile's videos for view counts and outliers, video details for the caption, the transcript for the first spoken line. When the person gave links, read those first.
 - For each one record: the link, the account, the view count, the first spoken line, the caption, and the on-screen text or cover when the tool returns it.
 - If a video cannot be read, skip it and count it under "could not check". Do not ask the person to paste captions or screenshots, and never fill a gap with a guess.
+- Very short videos (under about 8 seconds) usually carry the hook as on-screen text with a sound over it, so the transcript is empty or meaningless. Take the hook from the caption and mark it as a text hook.
+- Keyword search is strongest on TikTok. Instagram keyword search often returns low-view posts from institutions. For Instagram, use hashtag or popular search, or look up the Instagram accounts of the creators who won on TikTok.
 - If you could read fewer than 8 videos, tell the person the sample is thin before going on.
 
 ## Step 3: Work out why they stopped the scroll

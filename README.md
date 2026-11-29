@@ -47,6 +47,32 @@ Without a data source the skill still runs on web search and the links you give 
 
 These providers read public data. You are responsible for using them within each platform's terms.
 
+## competitor-teardown
+
+Point it at any TikTok or Instagram account. It pulls the account's real numbers and tells you what is working now, what only worked years ago, and what to borrow.
+
+1. **Pulls the account:** its most popular and latest videos, with views, saves, shares and length.
+2. **Splits now from then:** works out the account's usual views and checks whether its hits are current or history.
+3. **Finds the outliers:** videos that beat the account's own usual numbers, not just big numbers.
+4. **Names the patterns:** format, length, hook shape and ask, each backed by at least three videos.
+
+> Use competitor-teardown on @someaccount. My product is a habit tracker for students.
+
+Install it the same way as hook-generation, using the `competitor-teardown` folder or `competitor-teardown.zip`. About 10 to 15 data requests per account.
+
+## script-from-hook
+
+Give it one hook and it writes the rest of the video: a 20-second script paced from how your niche's top videos are actually built.
+
+1. **Finds 4 to 6 reference videos** that use the same kind of hook.
+2. **Maps how they are built:** when the hook ends, when the first proof lands, how long each beat runs, where the ask goes.
+3. **Writes the script** as a beat-by-beat table with spoken line, on-screen text and what to film.
+4. **Gives a second version** that changes one thing, so you can test it.
+
+> Use script-from-hook. Hook: "Budget my $412 paycheck with me." Product: a budgeting app for college students. Ask: comment "BUDGET".
+
+Install it the same way, using the `script-from-hook` folder or `script-from-hook.zip`. About 10 data requests per run.
+
 ## License
 
 MIT

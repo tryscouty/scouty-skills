@@ -93,6 +93,17 @@ Score each hook from 1 to 5 on four things, then rank by total:
 
 The score is a way to pick what to test first. It is not a prediction of views; say so.
 
+## Run it as a team
+
+The steps above are six jobs. Give each one to its own Claude, so no job grades its own work:
+
+1. **The scout** does steps 1 and 2: finds the niche's top videos and pulls their numbers and first lines.
+2. **The analyst** does step 3: names why each one stopped the scroll and which patterns repeat.
+3. **Three writers** do step 4. Each gets the analyst's patterns and a different pair of hook shapes, and writes 5 hooks without seeing the others' work.
+4. **The judge** does step 5: scores all 15 against the analyst's evidence, without knowing which writer wrote which, and ranks them.
+
+Where you can start subagents (Claude Code, or any setup with an agent or task tool), run each role as its own subagent and run the three writers at the same time. Where you cannot, do the six jobs one after another, and finish each before starting the next. Either way the person gets one answer back, in the format below.
+
 ## What to hand back
 
 1. **Top 5 hooks**, each with spoken line, on-screen text, first-second visual, the shape, the pain it targets, the videos it is based on, and its score.

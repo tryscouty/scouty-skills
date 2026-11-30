@@ -86,6 +86,33 @@ A focus group for your video. Ten simulated viewers from your niche each watch i
 
 It is a rehearsal, not a forecast: it finds weak moments, it does not predict views. Install it the same way, using the `scroll-test` folder or `scroll-test.zip`. Needs no data connection for a script; one or two data requests for a link.
 
+## comment-miner
+
+Reads a few hundred comments on a niche's top videos and hands you video ideas in the audience's own words.
+
+1. **Picks the videos** with the busiest comment sections.
+2. **Pulls 300 to 500 comments.**
+3. **Counts what keeps coming up:** price, "what's the name?", rivals, doubt, "does it work for me?".
+4. **Writes 20 video ideas,** each tied to a real comment.
+
+> Use comment-miner for workout apps.
+
+Install it the same way, using the `comment-miner` folder or `comment-miner.zip`. Needs a data connection; about 15 to 20 requests.
+
+## creator-brief
+
+Turns a niche's best videos into a one-page brief a UGC creator can film from.
+
+1. **A scout** finds the winners.
+2. **A format analyst** names how they are built.
+3. **A hook writer** writes five hook options.
+4. **A shot-list writer** turns it into shots.
+5. **An editor** writes the do's and don'ts.
+
+> Use creator-brief. Product: a budgeting app for college students. Goal: comment "BUDGET".
+
+Install it the same way, using the `creator-brief` folder or `creator-brief.zip`. About 15 data requests.
+
 ## License
 
 MIT

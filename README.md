@@ -73,6 +73,19 @@ Give it one hook and it writes the rest of the video: a 20-second script paced f
 
 Install it the same way, using the `script-from-hook` folder or `script-from-hook.zip`. About 10 data requests per run.
 
+## scroll-test
+
+A focus group for your video. Ten simulated viewers from your niche each watch it second by second and say where they would scroll and why. A moderator counts who left and hands you the fixes.
+
+1. **Lays the video out by the second** from your script or a posted video's link.
+2. **Casts ten viewers:** three ideal, three nearby, two casual, one skeptic, one fan.
+3. **Each watches alone** and reports the second they would scroll, the moment, and why.
+4. **The moderator counts** the drop-off, groups the reasons, and rewrites your first five seconds.
+
+> Use scroll-test on this script: [paste]. It is for people growing a consumer app.
+
+It is a rehearsal, not a forecast: it finds weak moments, it does not predict views. Install it the same way, using the `scroll-test` folder or `scroll-test.zip`. Needs no data connection for a script; one or two data requests for a link.
+
 ## License
 
 MIT

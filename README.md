@@ -127,6 +127,20 @@ Can't pick between your hooks? Put them in a bracket. A hundred simulated viewer
 
 It is a rehearsal, not a forecast: it tells you what to film first, it does not predict views. Install it the same way, using the `hook-battle` folder or `hook-battle.zip`. Works without a data connection; about 3 to 5 requests with one.
 
+## comment-sim
+
+See your comment section before you post. Fifty simulated commenters from your niche each leave the comment they'd really leave, then like each other's.
+
+1. **Hears your audience:** reads comments on your niche's top videos so the commenters write like real ones.
+2. **Casts 50 commenters:** the people it's for, regulars, skeptics, jokers, people with questions.
+3. **Writes the section,** calibrated to how real sections look (short, lots of thank-yous, few questions).
+4. **Runs a like round** and counts it with code, so the top comment rises the way it would.
+5. **Hands back** the likely top comment, the question you'll get most, the argument, what to pin and what to fix first.
+
+> Use comment-sim on this script: [paste]. It is for people growing a consumer app.
+
+It is a rehearsal, not a forecast. It also has a blind-test mode that scores a prediction against a posted video's real comments. Install it the same way, using the `comment-sim` folder or `comment-sim.zip`. Works without a data connection; about 3 to 5 requests with one.
+
 ## License
 
 MIT

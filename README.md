@@ -113,6 +113,20 @@ Turns a niche's best videos into a one-page brief a UGC creator can film from.
 
 Install it the same way, using the `creator-brief` folder or `creator-brief.zip`. About 15 data requests.
 
+## hook-battle
+
+Can't pick between your hooks? Put them in a bracket. A hundred simulated viewers from your niche vote round by round until one is left.
+
+1. **Hears your audience:** reads comments on your niche's top videos so the viewers talk like real ones.
+2. **Draws a random bracket** of up to 8 hooks.
+3. **Casts 100 viewers:** 30 ideal, 30 nearby, 20 casual scrollers, 10 skeptics, 10 fans.
+4. **Runs the rounds:** each viewer picks the hook they'd stop for and why; a script counts the votes.
+5. **Hands back the winner,** every score, the upset, and a fix for each loser.
+
+> Use hook-battle on these 8 hooks: [paste]. It is for people growing a consumer app. My bet is hook 3.
+
+It is a rehearsal, not a forecast: it tells you what to film first, it does not predict views. Install it the same way, using the `hook-battle` folder or `hook-battle.zip`. Works without a data connection; about 3 to 5 requests with one.
+
 ## License
 
 MIT

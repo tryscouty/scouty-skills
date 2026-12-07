@@ -1,87 +1,83 @@
 ---
 name: "comment-sim"
-description: "Before you post, 50 simulated commenters from your niche write your video's comment section and like each other's comments, so you see the likely top comment, the questions, the pushback and what to pin. Use on a script or a draft before posting."
+description: "Before you post, run your video past a simulated crowd from your niche: most scroll on, some like, save, share, comment and argue in the replies, and that engagement decides how far it spreads. Get its viral potential against your usual posts, then a rewrite built to get the crowd going."
 ---
 
-# Comment sim
+# Comment sim: a crowd for your video
 
-Fifty people from your niche watch your video before anyone else does. Each one leaves the comment they would really leave, then reads everyone else's and likes up to three. You get the comment section your video is likely to get: what rises to the top, what people ask, what they push back on, and what to change or pin before you post.
+Your video meets 50 people from your niche, the way a feed tests a new post. Like real life, most of them do nothing. Some like it, save it, send it to a friend, comment, or reply to each other. The comment section builds as they arrive, so a good argument pulls the next people in. How much the crowd engages decides how big the next wave is. After three waves you see whether the video keeps spreading or dies, what got the crowd going, and how to rewrite it so more of them join in.
 
-This is a rehearsal, not a forecast. The commenters are simulated. Say so in the answer.
+This is a rehearsal, not a forecast. The viewers are simulated and the wave model is a sandbox rule, not any platform's real algorithm. It cannot promise views. Say so in the answer.
 
 ## What you need from the person
 
 Ask only for what is missing, in one message:
 
 1. **The video.** A script, or a link to a draft or posted video.
-2. **The niche and who it is for,** in one line.
+2. **One of their usual posts** (a link or script) as the benchmark. Viral potential only means something next to a video whose real numbers they know. Without one, compare the original against the rewrite and say the result is relative.
+3. **The niche and who it is for,** in one line.
 
-For a link, read the transcript and caption with a connected social-data tool (for example ScrapeCreators or Apify). If the video has no voiceover, ask what the on-screen text says.
-
-If the video is already posted, do not read its comments before the simulation is written down (see "Test it blind").
+For links, read the transcript and caption with a connected social-data tool (for example ScrapeCreators or Apify). If a video has no voiceover, ask what the on-screen text says. Never show the crowd a video's real views, likes or comments.
 
 ## Step 1: Hear the audience
 
-With a data tool, read 50 to 100 comments on 2 or 3 of the niche's top recent videos (never on the video being tested). Note how people really write: length, slang, emoji, what they thank for, what they ask, what they mock. Without a data tool, use forums and reviews and say the run is lighter.
+With a data tool, read 50 to 100 comments on 2 or 3 of the niche's top recent videos (never the ones being tested). Note how people really write: length, slang, emoji, what they thank for, what they argue about, what they mock.
 
-## Step 2: Cast 50 commenters
+## Step 2: Cast the crowd
 
-One line each: who they are and why they would comment at all. Most viewers never comment, so cast the people who do:
+**Wave 1: 50 people,** the way a feed tests a post: 20 the video is for, 15 nearby (same world, not the target), 15 casual scrollers. **Waves 2 and 3: 25 people each,** wider every time (wave 2: 8 / 7 / 10; wave 3: 5 / 5 / 15). One line each: who they are and what they scrolled past just before.
 
-- 15 people the video is for;
-- 10 regulars who follow the account;
-- 10 skeptics;
-- 8 jokers and casual scrollers;
-- 7 people with a practical question.
+## Step 3: Each person watches, then acts
 
-## Step 3: Each one writes their comment
+People arrive one at a time. Each one has seen only their own profile, the video, and the top comments so far (in waves 2 and 3, the earlier waves' top comments too). Each records:
 
-Every commenter writes the one comment they would leave, in their own voice. **Write them the way real comment sections look, not the way a thoughtful person writes.** In our first blind test (a 283k-view hook-tips TikTok, scored against 172 real comments), real comments were:
+- **Seconds watched,** or the full length.
+- **What they do,** any of: nothing, `like`, `save`, `share` (sends it to someone), `comment`, `reply:<id>` (answers someone), `clike:<id>` (likes a comment).
+- **The comment or reply,** in their own voice.
 
-- 44% three words or fewer ("crazy hooks", "need this", an emoji);
-- 24% some form of thank you;
-- 10% questions;
-- a few that played the video's own lines back at it as a joke.
+Make it look like real life, because the first tests showed simulated crowds are too eager:
 
-The first, uncalibrated simulation wrote 8% short comments, 4% thank-yous and 34% questions: too smart. So about 20 of the 50 should be four words or fewer, about 12 should thank, and no more than 6 or 7 should ask a question, unless Step 1 showed this niche writes differently. Then save them to a file, one per line: `id|segment|who|comment`.
+- **More than half do nothing.** Casual scrollers mostly leave in the first few seconds.
+- **Comments are rare and short.** About 4 in 10 real comments are three words or fewer, a quarter are some form of thanks, and only about 1 in 10 is a question. An ordinary post gets one or two comments per 50 viewers, not six.
+- **Only share if they would really send it to a named person,** and only save if they would come back to it. Shares and saves are what separated a 105x outlier from its creator's usual post in our blind test; the per-viewer likes looked almost the same.
+- **Replies come from disagreement or a joke,** not politeness. A claim people can take sides on gets threads; a neutral tip gets nods.
 
-## Step 4: The like round
+Save each wave as a file, one line per person: `id|segment|seconds|actions|text` (use `-` for nothing).
 
-Every commenter reads all 50 comments and likes up to 3 that are not their own, the ones they would really tap. Save the picks (`id: 3 13 39`) and count them with code:
+Where you can start subagents (Claude Code, or any setup with an agent or task tool), give each segment of each wave to its own subagent, so no one writes the whole crowd with the answer in mind. Where you cannot, write people one after another and never change an earlier one.
+
+## Step 4: Count it with code
 
 ```
-python3 sim.py
+python3 crowd.py my-video/ usual-post/
 ```
 
-The most-liked comments are the predicted top of the section. `sim.py` also sorts every comment into themes (ask, save, thanks, critique, result, joke, praise, other) with one fixed rule set, so a later comparison with real comments is fair.
+Per wave it prints: how many did nothing, likes, saves, shares, comments, replies, comment likes, hold (share who watched at least half), momentum, and k, the size of the next wave. Then reach after three waves, reach next to the benchmark, the top comments and the biggest threads. The model is fixed and printed in the script, so two videos are always measured the same way.
 
-## Step 5: The thread
+## Step 5: Rewrite for the crowd
 
-For the top 3 comments, write the 2 or 3 replies each would get. This is where an argument starts, if one does.
+Read where it lost them: who did nothing and when they left, which comments got replies and which died alone, whether anyone would send it to someone. Rewrite the script to fix the biggest gap: a first line that holds the casual scrollers, one claim people can take sides on, a moment worth sending to a friend, a reason to save. Keep every claim true. Then run the rewrite past a fresh wave 1 cast the same way and compare momentum and k with the original. Say plainly that the simulator knew which one was the rewrite.
 
 ## What to hand back
 
-1. **The likely top comment** and why it rises.
-2. **The top 5** with their likes, then the theme shares.
-3. **The argument,** if one starts, and who starts it.
-4. **The question you will be asked most,** and a ready reply.
-5. **What to change before posting:** one line to add, cut or reword, tied to a comment.
-6. **What to pin,** and a follow-up video that answers the top question.
-7. **The caveat:** simulated commenters, a rehearsal and not a forecast.
+1. **Viral potential:** reach next to the benchmark, and whether each wave grew or shrank.
+2. **What got the crowd going,** or what left it cold: the top comments, the biggest thread, the share and save counts.
+3. **Who did nothing, and where they left.**
+4. **The rewrite,** with its wave 1 result next to the original's.
+5. **What to pin** and the reply to the comment most likely to start an argument.
+6. **The caveat:** simulated crowd, a sandbox model and not a forecast, how it was run (subagents or not), and how far the model's past blind tests got it right.
 
 ## Test it blind
 
-To check the skill on a video that is already posted: write the simulation and save it (commit it, or note the time) before reading a single real comment. Then pull the real comments and run:
+To check the skill, pick two posts from one account, its biggest outlier and a typical post, and keep their numbers in a file you do not read. Run both and save the prediction (commit it, or note the time) before opening that file. Report the result as it came out.
 
-```
-python3 sim.py real_comments.json
-```
+First blind test (Dec 2026): two posts from one creator, one with 105x the other's views. The crowd picked the right one, but by a hair (reach 181 against 172): the outlier kept spreading in wave 2 because of an argument in its comments, and the other died there. It badly understated the gap, so read reach as a direction, not a size.
 
-with the real comments saved as `[[likes, text], ...]`. It prints both theme shares, how much they overlap, and the real top 5 next to the predicted top 5. Report the score as it comes out, then any reading of your own, labelled as yours. Use what it missed to recast the next run.
+To check the comments alone against a posted video's real ones, `sim.py` sorts both into themes with one fixed rule set: save the simulated comments to `commenters.txt` and the like round to `likes.txt`, then `python3 sim.py real_comments.json`.
 
 ## After they post
 
-When real comments come in, run the same comparison. Keep the commenter types that matched, change the ones that did not.
+When real numbers come in, put them next to the prediction. If the crowd was too kind or too cold, recast that segment before the next run.
 
 ---
 

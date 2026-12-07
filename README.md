@@ -129,17 +129,17 @@ It is a rehearsal, not a forecast: it tells you what to film first, it does not 
 
 ## comment-sim
 
-See your comment section before you post. Fifty simulated commenters from your niche each leave the comment they'd really leave, then like each other's.
+A crowd for your video before you post it. Fifty simulated people from your niche meet it the way a feed tests a new post: most scroll on, some like, save, share, comment and argue in the replies. That engagement decides how big the next wave is.
 
-1. **Hears your audience:** reads comments on your niche's top videos so the commenters write like real ones.
-2. **Casts 50 commenters:** the people it's for, regulars, skeptics, jokers, people with questions.
-3. **Writes the section,** calibrated to how real sections look (short, lots of thank-yous, few questions).
-4. **Runs a like round** and counts it with code, so the top comment rises the way it would.
-5. **Hands back** the likely top comment, the question you'll get most, the argument, what to pin and what to fix first.
+1. **Casts the crowd:** the people it's for, people nearby, casual scrollers, in three widening waves.
+2. **Lets them act like real people:** most do nothing; comments are short; they only share what they'd really send someone.
+3. **Builds the comment section as they arrive,** so a good argument pulls the next wave in.
+4. **Counts it with code:** momentum per wave, whether it keeps spreading, reach next to one of your usual posts.
+5. **Rewrites your script** for more engagement and runs the new version past the crowd.
 
-> Use comment-sim on this script: [paste]. It is for people growing a consumer app.
+> Use comment-sim on this script: [paste]. My usual post for comparison: [link]. It is for people growing a consumer app.
 
-It is a rehearsal, not a forecast. It also has a blind-test mode that scores a prediction against a posted video's real comments. Install it the same way, using the `comment-sim` folder or `comment-sim.zip`. Works without a data connection; about 3 to 5 requests with one.
+It is a rehearsal, not a forecast, and it cannot promise views. In its first blind test it picked which of two videos got 105x the views, but it badly understated the gap. Install it the same way, using the `comment-sim` folder or `comment-sim.zip`. Works without a data connection; about 3 to 6 requests with one.
 
 ## License
 
